@@ -26,3 +26,41 @@ datasets-desinformacao.tar.gz
 
 # Artefatos de build do RTK (Rust) - nao versionados
 rtk_build/
+
+# Índice da prova de conceito de recuperação (prototipo/rag).
+# Reconstituível por `python -m prototipo.rag construir` a partir do corpus.
+# O manifesto é a declaração auditável do índice e fica versionado.
+prototipo/indice/*.jsonl
+prototipo/indice/*.npy
+prototipo/indice/vocabulario.json
+!prototipo/indice/manifesto.json
+# As medicoes ficam versionadas: sao a evidencia das tasks 3.1 a 3.4, e o
+# arquivo e pequeno. Reconstituivel por `aferir` e `varrer-alfa`, mas o ponto
+# de versionar e poder comparar com o que foi medido antes.
+!prototipo/indice/afericao_*.json
+!prototipo/indice/varredura_alfa_*.json
+
+# Segredos. A chave da Fact Check Tools API mora em .env, nunca no repositorio.
+.env
+*.env
+!*.env.example
+# Explícito: dados sensíveis do Engage, nunca versionar.
+docs/engage/.env
+
+# Bases novas de 19/09/2026 (change add-ampliacao-corpus-ptbr).
+# Brutos nao versionados, pelo mesmo motivo dos demais: tamanho, licenca de
+# terceiro e -- nas duas de conteudo de usuario -- texto de mensagem e
+# identificador pseudonimizado, que `acervo-circulacao` veda versionar.
+# Licenca, citacao, README e derivados agregados ficam versionados.
+datasets/01_nucleo_metodologico/whavax/WhaVax_dataset.csv
+datasets/01_nucleo_metodologico/whavax/*.ipynb
+datasets/01_nucleo_metodologico/whavax/*.py
+datasets/04_acervo_circulacao/telegram_antivacina_br/*.jsonl
+datasets/03_banco_estimulos/fakerecogna2/
+
+# Registros de sessão com participantes (task 6.5 de mvp-copiloto-verificacao).
+# Dados de pessoa, ainda que anônimos; só o relatório agregado é versionado.
+prototipo/avaliacao/sessoes/
+
+# Relatórios gerados pela bancada (python -m bancada rodar)
+bancada/relatorios/

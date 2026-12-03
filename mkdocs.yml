@@ -1,8 +1,8 @@
 site_name: Challenge 1 — Desinformação em Saúde
-site_description: "Portfólio de pesquisa do grupo ClearColors (G04) — Challenge 1 da residência em IA"
+site_description: "Portfólio de pesquisa do grupo 04 — Challenge 1 da residência em IA"
 
 repo_name: "challenge1_fakenews_g04"
-repo_url: "https://github.com/samarawwleticia/challenge1_fakenews_g04"
+repo_url: "https://github.com/grupo04-challenge01/challenge1_fakenews_g04"
 
 theme:
   name: material
@@ -45,12 +45,54 @@ nav:
   - Fase Engage:
       - Guiding Questions: engage/guiding-questions.md
       - Datasets e achados: engage/datasets.md
+      - Board do brainstorming: engage/board-brainstorming.md
+      - Kit do workshop da confiança: engage/kit-matriz-confianca.md
+      - Portfólio da fase Engage: engage/portfolio-engage.md
+  - Investigação forense:
+      - Casos selecionados: forense/casos-forense.md
+      - Ficha de caso: forense/ficha-de-caso.md
+      - Fichas:
+          - Caso 01 — vacina da febre amarela: forense/caso-01-febre-amarela.md
+          - Caso 02 — suco de inhame e dengue: forense/caso-02-inhame.md
+          - Caso 03 — vídeo de 2018: forense/caso-03-video-2018.md
+          - Caso 04 — bula e autismo: forense/caso-04-bula-autismo.md
+          - Caso 05 — vídeo editado da Anvisa: forense/caso-05-video-anvisa.md
+          - Caso 06 — fígado e médico de Sorocaba: forense/caso-06-figado-sorocaba.md
+  - Fase Investigate:
+      - Sonda do gerador: investigate/sonda-gerador.md
+      - Índice híbrido: investigate/indice-hibrido.md
+      - Tratamento dos datasets: investigate/tratamento-datasets.md
+      - Aferição da recuperação: investigate/afericao-recuperacao.md
+      - Ampliação do corpus: investigate/ampliacao-corpus.md
+  - Fase Act:
+      - Protótipo e avaliação: act/prototipo-avaliacao.md
+      - Relatório técnico: act/relatorio-tecnico.md
+      - Identidade da Dona Checa: identidade/paleta.md
+      - Chat web da Dona Checa: interface/chat-web.md
+      - Revisão do termo (LGPD): interface/revisao-termo-lgpd.md
+      - Parecer sobre o termo (LGPD): interface/parecer-termo-lgpd.md
+  - Showcase:
+      - Roteiro da demo: showcase/roteiro-demo.md
+      - Mapa da arquitetura: mapa/arquitetura.html
+      - Roteiro da apresentação: showcase/roteiro-apresentacao.md
+      - Apresentação (slides, reserva): showcase/apresentacao.md
+      - Roteiro do vídeo: showcase/roteiro-video.md
+      - Reflexão (rascunho): showcase/reflexao.md
+      - Organização e papéis: showcase/organizacao.md
+  - Arquitetura: arquitetura.md
+  - Requisitos: requisitos.md
   - Estado do projeto: estado.md
+  - Tasks pendentes: pendencias.md
 
 markdown_extensions:
   - attr_list
   - md_in_html
   - tables
   - admonition
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - toc:
       permalink: true

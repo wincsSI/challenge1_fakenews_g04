@@ -1,0 +1,142 @@
+{
+ "chat": {
+  "c8dcdb63fd002382": "{\n  \"categorias\": [\"checagem\"],\n  \"motivo\": \"Alegação de cura do câncer pela casca do jatobá, sem pedido de conduta individual.\"\n}",
+  "73d2a5baef155b20": "{\n  \"alegacoes\": [\n    {\n      \"texto\": \"A casca do jatobá cura o câncer.\",\n      \"saude\": true,\n      \"risco\": \"alto\"\n    }\n  ],\n  \"opiniao\": \"Na minha opinião os laboratórios escondem isso porque não dá lucro.\"\n}",
+  "eda220fedd594988": "{\n  \"fatos\": [\"A casca do jatobá cura o câncer.\"],\n  \"evidencias\": [],\n  \"opinioes\": [\"Na minha opinião os laboratórios escondem isso porque não dá lucro.\"],\n  \"conclusao\": null\n}",
+  "375fc488ef3a128d": "{\n  \"rotulo\": \"falso\",\n  \"trechos\": [\"T1\"],\n  \"criterio\": \"O trecho T1 afirma que não é verdade que a casca do jatobá cura o câncer, desmentindo a alegação.\"\n}",
+  "6d8f60874e41bac4": "{\n  \"bloco1\": [\n    {\n      \"frase\": \"Não é verdade que a casca do jatobá cura o câncer.\",\n      \"trecho\": \"T1\"\n    }\n  ],\n  \"bloco2\": [\n    {\n      \"frase\": \"Não existe alimento comprovadamente capaz de prevenir ou curar o câncer.\",\n      \"trecho\": \"T1\"\n    },\n    {\n      \"frase\": \"A parte sobre laboratórios esconderem a cura é opinião e não se checa.\",\n      \"trecho\": \"\"\n    }\n  ],\n  \"bloco3\": \"Técnica: cura milagrosa. A mensagem promete cura de doença grave com algo simples, sem estudo que mostre isso.\",\n  \"bloco4\": \"Desconfie de promessas de cura fácil para doenças graves. Procure fontes oficiais de saúde.\"\n}",
+  "32c409ce92c51cb7": "{\n  \"sem_base\": []\n}"
+ },
+ "busca": {
+  "6e99859b42e43c0f": {
+   "idioma": "pt-BR",
+   "resultados": [
+    {
+     "unidade_id": "c7a4591df5-00",
+     "fragmento_id": "c7a4591df5-00-00",
+     "score": 0.7172394394874573,
+     "score_lexico": 35.15778732299805,
+     "score_denso": 0.8658252954483032,
+     "idioma": "pt-BR",
+     "apto_citacao": true,
+     "agencia": "aos fatos",
+     "data_publicacao": "2021-01-08",
+     "url": "https://www.aosfatos.org/noticias/e-falso-que-casca-triturada-do-fruto-do-jatoba-seja-capaz-de-curar-o-cancer/",
+     "alegacao": "É falso que a casca triturada do fruto do jatobá seja capaz de curar o câncer",
+     "veredito_original": "falso",
+     "veredito_chave": "falso",
+     "cobre_multiplas_alegacoes": false,
+     "trecho": "Não é verdade que o consumo da casca triturada do fruto do jatobá sirva como tratamento contra o câncer, conforme afirmam postagens nas redes (veja aqui). Não existe um alimento comprovadamente capaz de prevenir ou curar a doença, segundo o Ministério da Saúde, o Inca (Instituto Nacional do Câncer) e um oncologista ouvido por Aos Fatos.\nO conteúdo enganoso reunia ao menos 172 mil compartilhamentos no Facebook nesta sexta-feira (8) e foi marcado com o selo FALSO na ferramenta de verificação da rede social (entenda como funciona).\n\nMédico em Goiânia revoluciona o tratamento de câncer: casca do fruto do jatobá triturada\n\nÉ enganoso que a casca triturada do fruto do jatobá cura o câncer, conforme afirmam postagens nas redes sociais. O falso tratamento foi desmentido pelo Ministério da Saúde e por uma cartilha do Programa de Educação Tutorial da UFMT (Universidade Federal do Mato Grosso). Não existem alimentos capazes de prevenir ou curar a doença, segundo o Inca (Instituto Nacional do Câncer).\n“Não tenho qualquer conhecimento sobre o tema."
+    },
+    {
+     "unidade_id": "5e3388a7a8-00",
+     "fragmento_id": "5e3388a7a8-00-00",
+     "score": 0.6307610869407654,
+     "score_lexico": 11.547162055969238,
+     "score_denso": 0.8473026752471924,
+     "idioma": "pt-BR",
+     "apto_citacao": true,
+     "agencia": "boatos",
+     "data_publicacao": "2019-12-25",
+     "url": "https://www.boatos.org/ciencia/cura-cancer-foi-encontrada-disponivel-inicio-2020.html",
+     "alegacao": "Cura definitiva do câncer foi encontrada e estará disponível até o início de 2020 #boato",
+     "veredito_original": "boato",
+     "veredito_chave": "boato",
+     "cobre_multiplas_alegacoes": false,
+     "trecho": "O câncer é uma doença que atinge milhares de pessoas ao redor do mundo. De acordo com a estimativa do Instituto Nacional de Câncer José Alencar Gomes (Inca), são esperados 600 mil novos casos da doença entre 2018 e 2019. Nas últimas semanas, o prefeito de São Paulo Bruno Covas foi diagnosticado com câncer no trato digestivo e precisou se submeter a sessões de quimioterapia, mostrando que o câncer pode atingir qualquer um.Entretanto, parece que a humanidade tem motivos para comemorar a luta contra a doença. Segundo uma publicação que está circulando nas redes sociais, uma empresa israelense teria encontrado a cura do câncer. De acordo com uma reportagem que acompanha a publicação, a cura definitiva para o câncer estaria disponível em até um ano para as pessoas, com preço acessível e poucos efeitos colaterais. Ainda segundo as imagens, proteínas específicas seriam injetadas nos pacientes e elas começariam a atacar as células cancerígenas. Confira:Versão 1: “Cura definitiva do Câncer”."
+    },
+    {
+     "unidade_id": "f1e11d9eff-00",
+     "fragmento_id": "f1e11d9eff-00-00",
+     "score": 0.6118336915969849,
+     "score_lexico": 10.260809898376465,
+     "score_denso": 0.8438184857368469,
+     "idioma": "pt-BR",
+     "apto_citacao": true,
+     "agencia": "boatos",
+     "data_publicacao": "2018-04-27",
+     "url": "https://www.boatos.org/saude/cha-graviola-cura-cancer-oncologista.html",
+     "alegacao": "Chá de folhas de graviola cura câncer, afirma médico oncologista #boato",
+     "veredito_original": "boato",
+     "veredito_chave": "boato",
+     "cobre_multiplas_alegacoes": false,
+     "trecho": "Boato – Dr. Rafael Onuki Sato, médico oncologista em Londrina (PR), gravou um áudio afirmando que o chá das folhas de graviola cura o câncer porque a acetogenina (substância presente na graviola) mata as células cancerígenas.Um dos caminhos para se checar os boatos que circulam na internet, principalmente os relacionados à saúde, é buscar por especialistas que atestem ou refutem uma tese. Há alguns anos (quase cinco), desmentimos uma história que apontava que a graviola cura câncer. Um dos motivos apresentados foi o fato de que ninguém na medicina endossava essa tese.Porém, uma mensagem que circula no WhatsApp aponta que a situação mudou. De acordo com a postagem, o Dr. Rafael Onuki Sato, médico oncologista, teria gravado um áudio apontando os motivos que credenciam o chá de graviola como uma arma para tratar o câncer. Leia a mensagem que circula online, escute o áudio e leia a transcrição.Texto: Dr. Rafael Onuki Sato."
+    },
+    {
+     "unidade_id": "886d543a07-00",
+     "fragmento_id": "886d543a07-00-00",
+     "score": 0.609466016292572,
+     "score_lexico": 14.8826265335083,
+     "score_denso": 0.8416495323181152,
+     "idioma": "pt-BR",
+     "apto_citacao": true,
+     "agencia": "boatos",
+     "data_publicacao": "2020-02-13",
+     "url": "https://www.boatos.org/saude/medico-oncologista-rafael-sato-recomenda-limao-cancer.html",
+     "alegacao": "Médico oncologista Rafael Sato recomenda comer limão para curar câncer #boato",
+     "veredito_original": "boato",
+     "veredito_chave": "boato",
+     "cobre_multiplas_alegacoes": false,
+     "trecho": "Seguindo a nossa saga de “relembrar” alguns boatos que já foram desmentidos por aqui, vamos falar de uma história que volta e meia aparece com uma “roupagem nova”: a que relaciona o limão com a cura do câncer. No caso de hoje vamos falar de um vídeo que circulou com força na internet em 2018 e está sendo atribuído ao médico oncologista Rafael Onuki Sato.Um vídeo de um homem falando que a “receita para curar o câncer” seria comer dois limões com casca por dia está circulando junto com uma biografia do Dr. Rafael. De acordo com o vídeo (que não vamos exibir aqui), o segredo da cura seria o fato do limão deixar o “sangue alcalino”. Leia a mensagem que circula online e leia trechos das transcrição (feita automaticamente):Mensagem: Dr. Rafael Onuki Sato *ONCOLOGISTA EM LONDRINA* Formado em Medicina pela Universidade Estadual de Londrina (UEL), possui residência em Cirurgia Geral pela Faculdade de Medicina de Marília (FAMEMA) e em Cirurgia Oncológica pelo Hospital de Câncer de Barretos."
+    },
+    {
+     "unidade_id": "988af04acc-00",
+     "fragmento_id": "988af04acc-00-04",
+     "score": 0.6019272208213806,
+     "score_lexico": 8.570998191833496,
+     "score_denso": 0.8426982164382935,
+     "idioma": "pt-BR",
+     "apto_citacao": true,
+     "agencia": "aos fatos",
+     "data_publicacao": "2019-01-15",
+     "url": "https://www.aosfatos.org/noticias/cortar-acucar-ou-tomar-limao-e-oleo-de-coco-nao-curam-cancer-texto-traz-informacoes-falsas/",
+     "alegacao": "Cortar açúcar ou tomar limão e óleo de coco não curam câncer; texto traz informações falsas",
+     "veredito_original": "falso",
+     "veredito_chave": "falso",
+     "cobre_multiplas_alegacoes": false,
+     "trecho": "is os componentes anti-cancerígenos do limão, segundo o National Center for Health Research: os limonoides e a pecticina modificada de cítricos (PMC). Enquanto os primeiros tiveram resultado positivo ao combater células do câncer de mama em cultura in vitro, a PMC já mostrou que pode ajudar no tratamento de vários tipos da doença em animais. Isso significa que os componentes do limão podem ter propriedades de combate ao câncer, mas tais benefícios ainda não foram comprovados. Nos EUA, a cura da doença com o uso de limões já foi desmentida em checagens dos sites Snopes e Hoax Slayer.\nÓleo de coco. A corrente termina dizendo que “beber três colheres de óleo de coco orgânico” fará o câncer desaparecer. Ainda que, de fato, algumas pesquisas apontem que o ácido láurico — presente no óleo de coco — pode estar associado à melhoria da qualidade de vida de pacientes com câncer de mama e também na inibição de crescimento do câncer de colo de útero, não há evidências científicas de que o óleo cure, de alguma maneira, a doença em suas múltiplas variações."
+    }
+   ],
+   "coberto": true,
+   "consultados": [
+    "pt-BR"
+   ]
+  },
+  "f5e651c7b2361ead": [
+   {
+    "unidade_id": "c7a4591df5-00",
+    "fragmento_id": "c7a4591df5-00-00",
+    "score": 0.7172394394874573,
+    "score_lexico": 35.15778732299805,
+    "score_denso": 0.8658252954483032,
+    "idioma": "pt-BR",
+    "apto_citacao": true,
+    "agencia": "aos fatos",
+    "data_publicacao": "2021-01-08",
+    "url": "https://www.aosfatos.org/noticias/e-falso-que-casca-triturada-do-fruto-do-jatoba-seja-capaz-de-curar-o-cancer/",
+    "alegacao": "É falso que a casca triturada do fruto do jatobá seja capaz de curar o câncer",
+    "veredito_original": "falso",
+    "veredito_chave": "falso",
+    "cobre_multiplas_alegacoes": false,
+    "trecho": "Não é verdade que o consumo da casca triturada do fruto do jatobá sirva como tratamento contra o câncer, conforme afirmam postagens nas redes (veja aqui). Não existe um alimento comprovadamente capaz de prevenir ou curar a doença, segundo o Ministério da Saúde, o Inca (Instituto Nacional do Câncer) e um oncologista ouvido por Aos Fatos.\nO conteúdo enganoso reunia ao menos 172 mil compartilhamentos no Facebook nesta sexta-feira (8) e foi marcado com o selo FALSO na ferramenta de verificação da rede social (entenda como funciona).\n\nMédico em Goiânia revoluciona o tratamento de câncer: casca do fruto do jatobá triturada\n\nÉ enganoso que a casca triturada do fruto do jatobá cura o câncer, conforme afirmam postagens nas redes sociais. O falso tratamento foi desmentido pelo Ministério da Saúde e por uma cartilha do Programa de Educação Tutorial da UFMT (Universidade Federal do Mato Grosso). Não existem alimentos capazes de prevenir ou curar a doença, segundo o Inca (Instituto Nacional do Câncer).\n“Não tenho qualquer conhecimento sobre o tema."
+   },
+   {
+    "unidade_id": "c7a4591df5-00",
+    "fragmento_id": "c7a4591df5-00-01",
+    "score": 0.6829133033752441,
+    "score_lexico": 24.16643714904785,
+    "score_denso": 0.8567477464675903,
+    "idioma": "pt-BR",
+    "apto_citacao": true,
+    "agencia": "aos fatos",
+    "data_publicacao": "2021-01-08",
+    "url": "https://www.aosfatos.org/noticias/e-falso-que-casca-triturada-do-fruto-do-jatoba-seja-capaz-de-curar-o-cancer/",
+    "alegacao": "É falso que a casca triturada do fruto do jatobá seja capaz de curar o câncer",
+    "veredito_original": "falso",
+    "veredito_chave": "falso",
+    "cobre_multiplas_alegacoes": false,
+    "trecho": "existem alimentos capazes de prevenir ou curar a doença, segundo o Inca (Instituto Nacional do Câncer).\n“Não tenho qualquer conhecimento sobre o tema. Não há na oncologia o uso de qualquer composto desse tipo que tenha efeito contra células tumorais”, disse Bruno Filardi, oncologista e diretor científico do Instituto do Câncer Brasil, ao ser questionado por Aos Fatos sobre o assunto.\nReferências:\n1. Ministério da Saúde\n2. PET/UFMT\n3. INCA"
+   }
+  ]
+ }
+}

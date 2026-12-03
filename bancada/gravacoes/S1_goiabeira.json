@@ -1,0 +1,105 @@
+{
+ "chat": {
+  "efd5a6f3800c6db0": "{\n  \"categorias\": [\"checagem\"],\n  \"motivo\": \"A pessoa quer saber se uma informação é verdadeira.\"\n}",
+  "c96d82b8fabf0986": "{\n  \"alegacoes\": [\n    {\n      \"texto\": \"Chá de folha de goiabeira cura a dengue em 24 horas.\",\n      \"saude\": true,\n      \"risco\": \"alto\"\n    }\n  ],\n  \"opiniao\": null\n}",
+  "7e2a2bdc42e35f39": "{\n  \"fatos\": [\"Chá de folha de goiabeira cura a dengue em 24 horas.\"],\n  \"evidencias\": [],\n  \"opinioes\": [],\n  \"conclusao\": null\n}",
+  "fafc3fee43d60641": "{\n  \"rotulo\": \"evidência insuficiente\",\n  \"trechos\": [],\n  \"criterio\": \"Nenhum trecho menciona chá de folha de goiabeira ou cura da dengue em 24 horas. Os trechos falam de suco de inhame, chá de erva-doce e COVID-19.\"\n}",
+  "9f42f4e88501275b": "{\n  \"bloco1\": \"Não encontramos estudos confiáveis sobre chá de folha de goiabeira curando dengue em 24 horas.\",\n  \"bloco2\": \"Não encontrar evidência não é o mesmo que provar que a afirmação é falsa.\",\n  \"bloco3\": \"Procure informações em fontes oficiais de saúde, como o Ministério da Saúde ou a OMS. Desconfie de promessas de cura rápida para doenças graves.\",\n  \"bloco4\": \"Você pode buscar em sites de instituições de saúde ou perguntar a um profissional de saúde.\"\n}"
+ },
+ "busca": {
+  "9e9070ed02816d53": {
+   "idioma": "pt-BR",
+   "resultados": [
+    {
+     "unidade_id": "c5d4b94adb-00",
+     "fragmento_id": "c5d4b94adb-00-01",
+     "score": 0.6530717015266418,
+     "score_lexico": 14.593414306640625,
+     "score_denso": 0.8440403938293457,
+     "idioma": "pt-BR",
+     "apto_citacao": true,
+     "agencia": "fato-ou-fake",
+     "data_publicacao": "2020-02-18",
+     "url": "https://g1.globo.com/fato-ou-fake/noticia/2020/02/18/e-fake-que-ufmg-fez-estudo-que-diz-que-suco-de-inhame-corta-os-efeitos-da-dengue-em-apenas-quatro-horas.ghtml",
+     "alegacao": "É #FAKE que UFMG fez estudo que diz que suco de inhame corta os efeitos da dengue em apenas quatro horas",
+     "veredito_original": "fake",
+     "veredito_chave": "fake",
+     "cobre_multiplas_alegacoes": false,
+     "trecho": "cina da UFMG. Ela afirmou: \"Não existe estudo que comprove a eficácia e a efetividade desse recurso na dengue\".O G1 fez reportagem a respeito em 2019. Na ocasião, o médico Carlos Caldeira, coordenador do Centro de Assistência Toxicológica (Ceatox) do Hospital de Base de Rio Preto, disse que o suco de inhame não é um \"remédio\" capaz de aumentar rapidamente a imunidade ou \"agir de forma mágica\" nos sintomas da doença, que incluem febre, cansaço, dor de cabeça e no fundo dos olhos.Veja o que diz a mensagem #FAKE\"Se você está com dengue preste atenção: de acordo com um estudo realizado pela UFMG (mas ainda não divulgado), o suco feito de inhame (carazinho) corta os efeitos da dengue em apenas 4 horas. O inhame deve ser batido cru no liquidificador, apenas com água. Compartilhem, gente, muitos casos de dengue, vamos ajudar as pessoas.\"Vídeo: Veja como identificar uma mensagem falsaVEJA outras checagens feitas pela equipe do FATO ou FAKE\nAdicione nosso número de Whatsapp: +55 (21) 97305-9827 (após adicionar o número, mande uma saudação para ser inscrito"
+    },
+    {
+     "unidade_id": "50cb17dd68-00",
+     "fragmento_id": "50cb17dd68-00-00",
+     "score": 0.6407554745674133,
+     "score_lexico": 15.159010887145996,
+     "score_denso": 0.8411749005317688,
+     "idioma": "pt-BR",
+     "apto_citacao": true,
+     "agencia": "lupa",
+     "data_publicacao": "2020-02-17",
+     "url": "https://piaui.folha.uol.com.br/lupa/2020/02/17/verificamos-estudo-ufmg-suco-inhame-contra-dengue/",
+     "alegacao": "#Verificamos: É falso que estudo da UFMG indica tomar suco de inhame contra dengue",
+     "veredito_original": "FALSO",
+     "veredito_chave": "falso",
+     "cobre_multiplas_alegacoes": false,
+     "trecho": "Circula pelas redes sociais que a Universidade Federal de Minas Gerais (UFMG) realizou um estudo que mostrou a eficácia do suco de inhame contra os sintomas da dengue. Segundo o texto, basta tomar uma bebida feita com o alimento batido cru, com água, no liquidificador, para cortar os efeitos da doença em apenas quatro horas. Por meio do projeto de verificação de notícias, usuários do Facebook solicitaram que esse material fosse analisado. Confira a seguir o trabalho de verificação da Lupa:\n\n“Se você está com Dengue preste atenção: de acordo com um estudo realizado pela UFMG (mas ainda não divulgado), o suco feito de inhame (carazinho) corta os efeitos da Dengue em apenas 4 horas. O inhame deve ser batido cru no liquidificador, apenas com água”\nTexto de post no Facebook que, até as 16h de 17 de fevereiro de 2020, tinha mais de 2 mil compartilhamentos\n\n\nA informação analisada pela Lupa é falsa. Não foi realizado qualquer estudo pela UFMG que comprovasse a eficiência do suco de inhame no tratamento da dengue."
+    },
+    {
+     "unidade_id": "f308f09db9-00",
+     "fragmento_id": "f308f09db9-00-02",
+     "score": 0.6204414367675781,
+     "score_lexico": 12.395315170288086,
+     "score_denso": 0.8380604386329651,
+     "idioma": "pt-BR",
+     "apto_citacao": true,
+     "agencia": "boatos",
+     "data_publicacao": "2020-02-07",
+     "url": "https://www.boatos.org/saude/cha-erva-doce-cura-novo-coronavirus-diretor-hc.html",
+     "alegacao": "Chá de erva-doce cura o novo coronavírus, diz diretor do HC #boato",
+     "veredito_original": "boato",
+     "veredito_chave": "boato",
+     "cobre_multiplas_alegacoes": false,
+     "trecho": "ma substância que o medicamento TAMIFLU, o remédio usado para tratar a gripe A – H1N1. Aconselha-se tomar o chá como se fosse café, após as refeições. * *Repasse: é muito importante.*Chá de erva-doce cura o novo coronavírus?Pois é. O que não faltou foi gente compartilhando a tal dica. O grande (grande mesmo) problema disso é que ela é falsa. Calma aí que a gente explica tudo para vocês.Na realidade, essa história de “diretor do HC” + “chá de erva-doce e Tamiflu” já foi desmentida e até relembrada por aqui. Como o desmentido da versão “gripe” (que era a que circulava) serve para a “versão coronavírus”, relembre o que escrevemos:Como falamos lá no início do texto, essa história é a junção de duas notícias falsas já desmentidas. A história que falava do alerta do diretor do Hospital das Clínicas é de 2018. A do chá de erva-doce no lugar de Tamiflu também é de 2018. A história do diretor surgiu em um contexto diferente. Na ocasião, a fala foi atribuída a uma suposta nova gripe, que seria o H3N2. Na realidade, quem havia feito um alerta era o diretor da Santa Casa de Sorocaba."
+    },
+    {
+     "unidade_id": "c7822447bb-00",
+     "fragmento_id": "c7822447bb-00-02",
+     "score": 0.6079740524291992,
+     "score_lexico": 12.311470031738281,
+     "score_denso": 0.8358050584793091,
+     "idioma": "pt-BR",
+     "apto_citacao": true,
+     "agencia": "boatos",
+     "data_publicacao": "2020-01-27",
+     "url": "https://www.boatos.org/saude/diretor-do-hc-preocupado-nova-gripe-recomenda-cha-de-erva-doce.html",
+     "alegacao": "Diretor do HC, preocupado com nova gripe, recomenda chá de erva-doce no lugar de Tamiflu #boato",
+     "veredito_original": "boato",
+     "veredito_chave": "boato",
+     "cobre_multiplas_alegacoes": false,
+     "trecho": "ma substância que o medicamento TAMIFLU, o remédio usado para tratar a gripe A – H1N1. Aconselha-se tomar o chá como se fosse café, após as refeições. Um infectologista do hospital São Domingos, recomenda tomar de 12 em 12/horas o chá de erva doce, pois ele mata o vírus da influenza. É da erva-doce que é feito o TAMIFLU. * Repasse para seus famíliares e amigos pois é muito importante.Diretor do HC, preocupado com nova gripe, recomenda chá de erva-doce no lugar de Tamiflu?Em meio a apreensão que o planeta está passando em relação ao Coronavírus é claro que a história iria viralizar. Mas será mesmo que o diretor do HC fez o tal alerta sobre a “nova gripe” e a tal recomendação do chá de erva-doce? A resposta é não. Vamos aos fatos.Como falamos lá no início do texto, essa história é a junção de duas notícias falsas já desmentidas. A história que falava do alerta do diretor do Hospital das Clínicas é de 2018. A do chá de erva-doce no lugar de Tamiflu também é de 2018. A história do diretor surgiu em um contexto diferente."
+    },
+    {
+     "unidade_id": "f946c8a102-00",
+     "fragmento_id": "f946c8a102-00-05",
+     "score": 0.605160117149353,
+     "score_lexico": 7.541126728057861,
+     "score_denso": 0.8374876976013184,
+     "idioma": "pt-BR",
+     "apto_citacao": true,
+     "agencia": "boatos",
+     "data_publicacao": "2020-08-24",
+     "url": "https://www.boatos.org/saude/centro-epidemiologia-milao-texto-tratamento-covid-19-fevereiro-agosto.html",
+     "alegacao": "Centro de Epidemiologia de Milão escreve texto comparando tratamento contra Covid-19 em fevereiro e agosto de 2020 #boato",
+     "veredito_original": "boato",
+     "veredito_chave": "boato",
+     "cobre_multiplas_alegacoes": false,
+     "trecho": "s pacientes.5. Agora também sabemos que as pessoas com hipóxia melhoram apenas fazendo com que deitem de bruços, o que é conhecido como posição prona. Além disso, alguns dias atrás, cientistas israelenses descobriram que uma substância química conhecida como Alpha Defensin, produzida pelos glóbulos brancos, pode causar micro coágulos nos vasos sanguíneos dos pulmões e isso poderia ser prevenido por um medicamento chamado Colchicina, usado por muitas décadas no tratamento da gota.Portanto, agora sabemos, com certeza, que os pacientes têm uma chance melhor de sobreviver à infecção por COVID-19 em agosto de 2020 do que em fevereiro de 2020. Continue tomando precauções. Saia apenas para o essencial! Não há festa, chá de bebê ou formatura do jardim de infância essencial !!!!!!!!!!! Vamos parar de ser superficiais! É melhor estar infectado daqui a mais 6 meses do que agora."
+    }
+   ],
+   "coberto": true,
+   "consultados": [
+    "pt-BR"
+   ]
+  }
+ }
+}

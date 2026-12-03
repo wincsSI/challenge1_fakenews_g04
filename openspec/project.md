@@ -1,9 +1,9 @@
-# Contexto do Projeto — ClearColors / Challenge 1
+# Contexto do Projeto — Grupo 04 / Challenge 1
 
 ## O que é este repositório
 
 Documentação spec-driven do Challenge 1 (Fake News / Desinformação) da residência
-em IA, conduzido pelo grupo ClearColors sob a metodologia CBL
+em IA, conduzido pelo grupo 04 sob a metodologia CBL
 (Challenge Based Learning).
 
 As specs aqui descrevem **artefatos de pesquisa e critérios de aceitação de
@@ -21,8 +21,26 @@ especificadas em changes próprios.
   vieses, construir critérios de confiança. As três precisam ter cobertura
   rastreável em capability; nenhuma é opcional.
 - **Recorte adotado:** desinformação em saúde pública.
-- **Sub-recorte:** em aberto. Candidatos: vacinação, doença crônica,
-  suplementos e produtos naturais. Decisão prevista para a fase Investigate.
+- **Sub-recorte:** **vacinação**. Decidido em 17/09/2026 — ver nota abaixo.
+  Descartados como recorte: doença crônica, suplementos e produtos naturais.
+
+### Nota de decisão — 17/09/2026: sub-recorte
+
+O sub-recorte estava em aberto desde o Engage, bloqueando a curadoria dos casos
+de `avaliacao-instrumento`. Foi fechado em **vacinação** ao avaliar a entrada do
+corpus de Telegram antivacina (`add-ampliacao-corpus-ptbr`), que cobre
+jan/2020 a jun/2025 em português.
+
+O que pesou não foi o tamanho da base, e sim o fato de ela ser o único material
+disponível ao projeto que mostra **o que circulou, em que canal e quando** —
+insumo que nenhuma das bases de checagem fornece, porque agência publica o
+desmentido, não a difusão. Vacinação é também o único dos três candidatos em que
+o projeto passa a ter, ao mesmo tempo, checagem com texto integral
+(FactCenter), veredito de especialista clínico (WhaVax) e circulação medida.
+
+Os outros dois candidatos não estão proibidos como conteúdo: uma alegação sobre
+suplemento continua verificável pelo protótipo. O que a decisão fixa é onde a
+curadoria de casos, a medição de cobertura e o teste com usuário se concentram.
 
 ## Princípio arquitetural que restringe todas as soluções
 
@@ -63,14 +81,30 @@ qualquer capability. Ver `changes/mvp-copiloto-verificacao/design.md`, decisão 
 
 ## Cronograma
 
-| Fase | Período | Foco |
-| --- | --- | --- |
-| Engage | 07/09 a 11/09 | Entender o desafio |
-| Investigate | Semanas 2–3 | Pesquisa e descoberta |
-| Act | Semanas 4–5 | Desenvolvimento |
-| Showcase | Semana 6 | Partilha de conhecimento |
+| Semana | Fase | Datas | Foco |
+| --- | --- | --- | --- |
+| 1 | Engage | 07/09 a 11/09 | Entender o desafio |
+| 2 | Investigate | 14/09 a 18/09 | Pesquisa e descoberta |
+| 3 | Investigate | **21/09 a 25/09** | Pesquisa e descoberta |
+| 4 | Act | 28/09 a 02/10 | Desenvolvimento |
+| 5 | Act | 05/10 a 09/10 | Desenvolvimento |
+| 6 | Showcase | 12/10 a 16/10 | Partilha de conhecimento |
 
 Observação: 07/09 é feriado; a semana operacional do Engage começa em 08/09.
+
+As datas por semana foram derivadas em 20/09/2026 da proposta do challenge, que
+declara a vigência do Engage (07/09 a 11/09) e a fase de cada semana, mas não as
+datas das demais. A proposta confirma o cronograma que já constava aqui; o que
+foi acrescentado é o calendário explícito, porque «semanas 2–3» não deixava
+óbvio que o Investigate encerra em **25/09** e o Act começa em **28/09**.
+
+### Entregas declaradas por fase
+
+A proposta detalha apenas a semana 1. Para o Engage, as atividades são
+investigação forense, elaboração de guiding questions, workshop da confiança
+(matriz) e exploração de datasets públicos — e a **entrega** declarada é
+«processo investigativo + guiding questions». As guiding questions estão
+prontas desde 11/09; o processo investigativo, não.
 
 ## Entregáveis finais do desafio
 
@@ -91,11 +125,28 @@ Observação: 07/09 é feriado; a semana operacional do Engage começa em 08/09.
 - `specs/` está vazio por design: no dia 1 não há nenhuma capability
   estabelecida como verdade corrente.
 
-## Changes previstos
+## Changes
+
+Estado em 13/10/2026. Contagem viva em `docs/estado.md`.
 
 | Change | Fase | Estado |
 | --- | --- | --- |
-| `add-engage-desinformacao-saude` | Engage | ativo |
-| `add-instrumento-avaliacao-ptbr` | Investigate | não iniciado |
-| `add-copiloto-leitura-lateral` | Act | não iniciado |
-| `add-rag-evidencia-primaria` | Act | não iniciado |
+| `add-engage-desinformacao-saude` | Engage | completo |
+| `add-tratamento-datasets-ptbr` | Investigate | ativo, falta a 5.4 |
+| `add-ampliacao-corpus-ptbr` | Investigate | completo |
+| `add-selecao-modelos-arquitetura-rag` | Investigate | completo |
+| `fix-resposta-sem-evidencia` | Investigate → Act | completo |
+| `mvp-copiloto-verificacao` | Act | completo |
+| `add-identidade-dona-checa` | Act | completo |
+| `add-interface-chat-web` | Act | completo |
+| `add-entrada-por-link` | Act | completo |
+| `add-gerador-api-deepseek` | Act | completo |
+| `fix-qualidade-gerador-remoto` | Act | completo |
+| `fix-teto-resposta` | Act | completo |
+| `fix-pergunta-e-conduta` | Act | completo |
+| `fix-limitacoes-mvp` | Act | completo |
+| `add-notebook-avaliacao-modelo` | Act | completo |
+| `add-cobertura-alegacao-ampla` | Act | bloqueado, fora da `main` |
+| `add-portfolio-showcase` | Showcase | em andamento: portfólio feito; demo, apresentação e reflexão |
+
+Nenhum está arquivado. A ordem de arquivamento está em `docs/pendencias.md`.

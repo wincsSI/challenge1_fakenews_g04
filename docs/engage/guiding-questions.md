@@ -32,7 +32,7 @@ Critérios aplicados, conforme a capability `guiding-questions` do change
 
 - Quadro: Problema
 - Fonte: `derivados/factcenter_subset_saude.csv` (campos `categories`, `tags`,
-  `rating`) e `derivados/fakerecogna_subset_saude_ciencia.csv` (5.058 itens)
+  `rating`) e `derivados/fakerecogna2_subset_saude_ciencia.csv` (26.436 itens)
 - Impacto alto · incerteza média
 - Caveat: a distribuição do corpus é enviesada para 2020 e covid (54% dos
   registros em 2020, 56% mencionam covid). A frequência medida é a frequência
@@ -188,9 +188,19 @@ Investigate.
 
 ## Registro de fusão
 
-Seis candidatas foram absorvidas: duas em GQ-08, três em GQ-09, uma em GQ-11, e
-três em GQ-12. As formulações originais ficam registradas nas entradas
+Seis candidatas foram absorvidas: **uma em GQ-08, duas em GQ-09, uma em GQ-11 e
+duas em GQ-12.** As formulações originais ficam registradas nas entradas
 correspondentes acima, para rastreabilidade.
+
+**Regra de contagem**, porque as duas leituras possíveis dão números
+diferentes: `fundida` conta a nota **absorvida**, não a nota fundida. Uma
+guiding question formada por três notas do board consome três candidatas e
+produz **duas** fundidas, porque uma das três é a que dá origem à pergunta.
+Sob essa regra: 12 mantidas + 6 fundidas + 10 fechadas + 12 descartadas = 40,
+que é o total de notas do board.
+
+Correspondência nota a nota em
+[Board do brainstorming](board-brainstorming.md), coluna *Destino*.
 
 ## Registro de descarte
 

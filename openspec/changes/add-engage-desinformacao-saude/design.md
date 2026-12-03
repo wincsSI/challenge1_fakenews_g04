@@ -95,3 +95,85 @@ com motivo registrado, como o requirement de qualidade já exige.
 
 Nenhuma dessas questões é decidida neste change. Todas entram no backlog de
 `guiding-questions`.
+
+## Decisão de 20/09/2026: `add-instrumento-avaliacao-ptbr` não será aberto
+
+A task 7.4 previa abrir um change próprio para a construção do instrumento de
+avaliação em PT-BR, na fase Investigate. **O change não será aberto**, e a
+responsabilidade fica com a capability `avaliacao-instrumento` de
+`mvp-copiloto-verificacao`.
+
+### Por que
+
+**A capability já cobre o escopo inteiro.** Os quatro requirements de
+`avaliacao-instrumento` são conjunto local de avaliação, itens-armadilha para
+medir aceitação cega, métricas de resultado e de guarda, e protocolo ético.
+Não sobra nada que o change novo fosse cobrir — ele duplicaria a spec em vez de
+acrescentar.
+
+**O material já existe, e veio do Investigate.** A ampliação do corpus entregou
+o que o instrumento precisa como estímulo: 950 mensagens do WhaVax com veredito
+de quatro médicos, das quais **84 são empates 2-2** — casos difíceis já
+identificados por especialista —, 300 itens estratificados da FakeRecogna 2.0, e
+os 245 registros `misto` do corpus de checagem, reservados como conjunto de
+teste da decomposição. Abrir um change para coletar o que já está coletado não
+tem objeto.
+
+**O calendário fechou a janela.** O Investigate encerra em 25/09 e o Act começa
+em 28/09. Abrir um change de Investigate a cinco dias do fim da fase criaria
+uma dívida de processo maior que a que resolve — o change nasceria e seria
+arquivado sem execução.
+
+### O que isso obriga
+
+A ausência do change **não** reduz o escopo. As seis tasks do bloco 6 de
+`mvp-copiloto-verificacao` continuam valendo integralmente, e a mais crítica
+delas — a submissão ao comitê de ética — não muda de dono nem de prazo.
+
+O que muda é apenas onde o trabalho é rastreado: em `avaliacao-instrumento`, e
+não em change próprio.
+
+## Decisão de 24/09/2026: o quadro Sucesso não roda como quadro de divergência
+
+A task 3.1 mandava rodar Problema, Público **e** Sucesso em modo privado. Os
+dois primeiros rodaram e estão transcritos em
+`docs/engage/board-brainstorming.md`, com 19 e 5 notas. **O quadro Sucesso não
+recebeu nenhuma nota, e não vai receber.** A task 3.1 passa a nomear apenas
+Problema e Público.
+
+### Por que
+
+**Nenhuma spec exige o quadro Sucesso como fonte de notas.** O único requirement
+que menciona os cinco quadros é «Rastreabilidade até o brainstorming», em
+`specs/guiding-questions/spec.md`, e o que ele exige é que **cada guiding
+question** esteja associada ao quadro que a originou — não que todo quadro
+origine guiding question. As 12 GQ têm quadro declarado. O requirement está
+cumprido.
+
+**O conteúdo do quadro já estava fixado antes da sessão, e não por nós.** A
+restrição de produto de `openspec/project.md` determina que a métrica primária
+é ganho de discernimento do usuário, incluindo transferência, e não acurácia
+de classificador. Rodar divergência sobre «como saberíamos que funcionou»
+convidaria o grupo a propor métricas que a restrição já proíbe.
+
+**As métricas têm dono, e não é esta fase.** Discernimento, transferência,
+tempo até decisão fundamentada, consulta a fonte externa e as quatro métricas
+de guarda foram absorvidas pela capability `avaliacao-instrumento` de
+`mvp-copiloto-verificacao`. Isso já constava do registro do backlog em
+`docs/engage/guiding-questions.md`, seção «Agrupamento que não gerou pergunta
+pesquisável» — a decisão de hoje apenas alinha a task àquele registro, que a
+antecedia.
+
+### O que isso obriga
+
+**As métricas continuam sendo entregável**, e nenhuma sai de escopo. O que muda
+é onde são tratadas: nas tasks 6.1 a 6.6 de `mvp-copiloto-verificacao`, e não
+num quadro de board.
+
+**A regra do modo privado sobrevive onde tem efeito.** Ela existe contra
+ancoragem, e ancoragem só é risco onde há divergência a ancorar. Continua
+valendo para Problema e Público, que é onde rodou.
+
+**Se a restrição de produto mudar, esta decisão reabre.** Métrica primária
+diferente exigiria divergência nova sobre sucesso, e aí o quadro volta.
+

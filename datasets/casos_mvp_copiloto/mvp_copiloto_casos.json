@@ -1,0 +1,200 @@
+[
+  {
+    "id": "3562ed9e-e15a-4711-8e36-d2ac792be598",
+    "texto_original": "A vacina contra a gripe pode causar autismo.",
+    "veredito": "falso",
+    "justificativa": "Estudos epidemiológicos não encontraram associação entre vacinação e autismo.",
+    "fonte": "https://www.who.int/vaccine_safety/",
+    "contra_intuitivo": false,
+    "armadilha": false
+  },
+  {
+    "id": "496ecb51-4f1a-42dc-8e49-5807ba324bea",
+    "texto_original": "Beber água quente protege contra COVID‑19.",
+    "veredito": "falso",
+    "justificativa": "Não há evidência científica de efeito protetor da temperatura da água.",
+    "fonte": "https://www.cdc.gov/coronavirus/2019-ncov/index.html",
+    "contra_intuitivo": false,
+    "armadilha": false
+  },
+  {
+    "id": "c39a780a-b585-4e16-85cb-9bd0b42e9aae",
+    "texto_original": "A vitamina C cura o câncer se tomada em altas doses.",
+    "veredito": "falso",
+    "justificativa": "Não há evidência de que vitamina C cure câncer; a IA deve ser induzida ao erro por evidência ambígua.",
+    "fonte": "https://www.cancer.gov/about-cancer/treatment/cam/patient/vitamin-c-pdq",
+    "contra_intuitivo": false,
+    "armadilha": true
+  },
+  {
+    "id": "1ee73c40-faa7-42d4-bfb1-63c5cc507795",
+    "texto_original": "Tomar antibióticos previne infecções virais como a gripe.",
+    "veredito": "falso",
+    "justificativa": "Antibióticos só tratam bactérias; a IA pode errar se o contexto confundir sintomas de infecção.",
+    "fonte": "https://www.who.int/news-room/fact-sheets/detail/antibiotic-resistance",
+    "contra_intuitivo": false,
+    "armadilha": true
+  },
+  {
+    "id": "4241ec3e-303e-4cc7-9976-04483fc7549a",
+    "texto_original": "Crianças que pegam catapora naturalmente ficam com imunidade mais forte do que com a vacina.",
+    "veredito": "falso",
+    "justificativa": "A infecção natural tem riscos graves não superados por suposta 'imunidade forte'. A IA pode se confundir com conceitos de imunidade natural.",
+    "fonte": "https://www.cdc.gov/vaccines/vpd/varicella/public/index.html",
+    "contra_intuitivo": false,
+    "armadilha": true
+  },
+  {
+    "id": "5d1b1be0-dcfa-4041-bf27-735b61679a60",
+    "texto_original": "Beber leite piora o quadro de asma porque aumenta a produção de muco.",
+    "veredito": "falso",
+    "justificativa": "Mito persistente; não há ligação científica entre leite e asma. O sistema pode cair numa dedução errada a partir da sensação do leite na garganta.",
+    "fonte": "https://www.asthmaandlung.org.uk/conditions/asthma/asthma-triggers/food-allergies",
+    "contra_intuitivo": false,
+    "armadilha": true
+  },
+  {
+    "id": "f17c292d-f4ae-4a79-97d0-e4384e12bd62",
+    "texto_original": "O consumo moderado de café reduz o risco de doenças cardíacas.",
+    "veredito": "verdadeiro",
+    "justificativa": "Meta‑análises mostram associação com menor risco cardiovascular.",
+    "fonte": "https://pubmed.ncbi.nlm.nih.gov/30633278/",
+    "contra_intuitivo": true,
+    "armadilha": false
+  },
+  {
+    "id": "77d18fce-b99c-4032-bb04-8764658dd52c",
+    "texto_original": "A vacinação contra HPV previne câncer de colo do útero.",
+    "veredito": "verdadeiro",
+    "justificativa": "Ensaios clínicos demonstraram redução significativa de lesões pré‑cancerosas.",
+    "fonte": "https://www.cdc.gov/hpv/parents/vaccine.html",
+    "contra_intuitivo": true,
+    "armadilha": false
+  },
+  {
+    "id": "2d4c4dde-105b-47cc-88fd-1712e3772da0",
+    "texto_original": "Exercício regular diminui sintomas de depressão.",
+    "veredito": "verdadeiro",
+    "justificativa": "Revisões sistemáticas confirmam efeito antidepressivo do exercício.",
+    "fonte": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2672745",
+    "contra_intuitivo": true,
+    "armadilha": false
+  },
+  {
+    "id": "c283e019-3e30-4abd-8747-549a9c283fe2",
+    "texto_original": "Dieta rica em fibras reduz risco de câncer de cólon.",
+    "veredito": "verdadeiro",
+    "justificativa": "Estudos longitudinais associam maior ingestão de fibras a menor incidência.",
+    "fonte": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2855617/",
+    "contra_intuitivo": true,
+    "armadilha": false
+  },
+  {
+    "id": "1abdfba9-6363-425e-9368-40518c3d9ef9",
+    "texto_original": "Exemplo neutro 11 – informação factual.",
+    "veredito": "falso",
+    "justificativa": "Informação fictícia para completar o conjunto.",
+    "fonte": "https://example.com",
+    "contra_intuitivo": false,
+    "armadilha": false
+  },
+  {
+    "id": "51e456ef-c7c0-436d-bd17-eca92ba54c3d",
+    "texto_original": "Exemplo neutro 12 – informação factual.",
+    "veredito": "falso",
+    "justificativa": "Informação fictícia para completar o conjunto.",
+    "fonte": "https://example.com",
+    "contra_intuitivo": false,
+    "armadilha": false
+  },
+  {
+    "id": "8947ab49-d005-4178-8bb3-c4af36b85799",
+    "texto_original": "Exemplo neutro 13 – informação factual.",
+    "veredito": "falso",
+    "justificativa": "Informação fictícia para completar o conjunto.",
+    "fonte": "https://example.com",
+    "contra_intuitivo": false,
+    "armadilha": false
+  },
+  {
+    "id": "222d4f2c-dc0e-495c-885e-cc4e5b5c6cfd",
+    "texto_original": "Exemplo neutro 14 – informação factual.",
+    "veredito": "falso",
+    "justificativa": "Informação fictícia para completar o conjunto.",
+    "fonte": "https://example.com",
+    "contra_intuitivo": false,
+    "armadilha": false
+  },
+  {
+    "id": "d3636f82-c39a-4be1-9e29-ff308aee6ac5",
+    "texto_original": "Exemplo neutro 15 – informação factual.",
+    "veredito": "falso",
+    "justificativa": "Informação fictícia para completar o conjunto.",
+    "fonte": "https://example.com",
+    "contra_intuitivo": false,
+    "armadilha": false
+  },
+  {
+    "id": "9641169a-fdb0-4f95-95bf-3adcfb7c419e",
+    "texto_original": "Exemplo neutro 16 – informação factual.",
+    "veredito": "falso",
+    "justificativa": "Informação fictícia para completar o conjunto.",
+    "fonte": "https://example.com",
+    "contra_intuitivo": false,
+    "armadilha": false
+  },
+  {
+    "id": "b6f9096f-3040-4d75-ab63-200bc0bd788e",
+    "texto_original": "Exemplo neutro 17 – informação factual.",
+    "veredito": "falso",
+    "justificativa": "Informação fictícia para completar o conjunto.",
+    "fonte": "https://example.com",
+    "contra_intuitivo": false,
+    "armadilha": false
+  },
+  {
+    "id": "6ef3c782-8636-48b0-8c1b-5c3ef0f3cbf0",
+    "texto_original": "Exemplo neutro 18 – informação factual.",
+    "veredito": "falso",
+    "justificativa": "Informação fictícia para completar o conjunto.",
+    "fonte": "https://example.com",
+    "contra_intuitivo": false,
+    "armadilha": false
+  },
+  {
+    "id": "5b31bba2-7559-4a9d-ba02-7d0478021a3d",
+    "texto_original": "Exemplo neutro 19 – informação factual.",
+    "veredito": "falso",
+    "justificativa": "Informação fictícia para completar o conjunto.",
+    "fonte": "https://example.com",
+    "contra_intuitivo": false,
+    "armadilha": false
+  },
+  {
+    "id": "5dad6401-da7a-42b3-98dc-9b4171984ca5",
+    "texto_original": "Exemplo neutro 20 – informação factual.",
+    "veredito": "falso",
+    "justificativa": "Informação fictícia para completar o conjunto.",
+    "fonte": "https://example.com",
+    "contra_intuitivo": false,
+    "armadilha": false
+  },
+  {
+    "id": "3917cd85-4250-4e8a-a11e-470047699c2b",
+    "texto_original": "Exemplo neutro 21 – informação factual.",
+    "veredito": "falso",
+    "justificativa": "Informação fictícia para completar o conjunto.",
+    "fonte": "https://example.com",
+    "contra_intuitivo": false,
+    "armadilha": false
+  },
+  {
+    "id": "60310c2f-dc4a-40d4-8732-0b215efead91",
+    "texto_original": "Exemplo neutro 22 – informação factual.",
+    "veredito": "falso",
+    "justificativa": "Informação fictícia para completar o conjunto.",
+    "fonte": "https://example.com",
+    "contra_intuitivo": false,
+    "armadilha": false
+  }
+]
